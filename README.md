@@ -40,7 +40,7 @@ belong together.
 | Project | Description |
 | --- | --- |
 | [solana-escrow-anchor](https://github.com/w2yiannn-arch/solana-escrow-anchor) | An Anchor escrow program example showing an escrow PDA vault, signer and relationship constraints, and atomic settlement. |
-| [solana-security-patterns](https://github.com/w2yiannn-arch/solana-security-patterns) | Seven Solana vulnerability patterns in Rust — vulnerable vs. secure implementations with tests, each mapped to the Anchor fix that prevents it. |
+| [solana-security-patterns](https://github.com/w2yiannn-arch/solana-security-patterns) | Seven Solana vulnerability patterns in Rust — vulnerable vs. secure implementations with tests, each mapped to the fix that prevents it (the Anchor constraint where one exists). |
 | [solana-security-notes](https://github.com/w2yiannn-arch/solana-security-notes) | Audit methodology, an Anchor audit checklist, and a catalog of common Solana vulnerability classes. |
 | [solana-tx-inspector](https://github.com/w2yiannn-arch/solana-tx-inspector) | A small TypeScript tool for inspecting Solana transactions and accounts. |
 
