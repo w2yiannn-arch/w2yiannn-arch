@@ -39,15 +39,15 @@ belong together.
 
 | Project | Description |
 | --- | --- |
-| [solana-escrow-anchor](https://github.com/w2yiannn-arch/solana-escrow-anchor) | An Anchor escrow program example showing vault PDAs, signer and relationship constraints, and safe settlement. |
-| [solana-security-patterns](https://github.com/w2yiannn-arch/solana-security-patterns) | Secure Anchor code patterns for the checks Solana programs most often get wrong. |
+| [solana-escrow-anchor](https://github.com/w2yiannn-arch/solana-escrow-anchor) | An Anchor escrow program example showing an escrow PDA vault, signer and relationship constraints, and atomic settlement. |
+| [solana-security-patterns](https://github.com/w2yiannn-arch/solana-security-patterns) | Seven Solana vulnerability patterns in Rust — vulnerable vs. secure implementations with tests, each mapped to the Anchor constraint that prevents it. |
 | [solana-security-notes](https://github.com/w2yiannn-arch/solana-security-notes) | Audit methodology, an Anchor audit checklist, and a catalog of common Solana vulnerability classes. |
-| [solana-tx-inspector](https://github.com/w2yiannn-arch/solana-tx-inspector) | A small TypeScript tool for inspecting Solana transactions, accounts, and instruction data. |
+| [solana-tx-inspector](https://github.com/w2yiannn-arch/solana-tx-inspector) | A small TypeScript tool for inspecting Solana transactions and accounts. |
 
 ## Contact
 
 - 📧 Email: [w2y.iannn@gmail.com](mailto:w2y.iannn@gmail.com)
-- 🇮🇩 Based in Indonesia, working with teams and bounty programs worldwide.
+- 🇮🇩 Based in Indonesia, available to work with teams and bounty programs worldwide.
 
 If you are building on Solana and want a second pair of eyes on your
 program's account validation, or you are running a security bounty and want
