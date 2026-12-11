@@ -1,8 +1,8 @@
 # Hi, I'm Andriansyah 👋
 
 Solana security researcher and builder based in Indonesia. I audit Solana
-programs, write about program security, and build small, focused tools and
-examples around the Anchor framework.
+programs, write about program security, and build small, focused tooling
+and Anchor examples.
 
 On Solana, the caller chooses every account an instruction receives — so a
 program is only as safe as the proofs it performs on those accounts. My work
@@ -19,8 +19,8 @@ belong together.
 - ✍️ **Security research and writing** — documenting vulnerability classes,
   audit methodology, and checklists in plain language that builders can
   apply before an audit, not just after one.
-- 🛠️ **Tooling in TypeScript and Python** — small utilities for inspecting
-  transactions and accounts, and for supporting audit and testing workflows.
+- 🛠️ **Tooling in TypeScript** — a small utility for inspecting Solana
+  transactions and accounts.
 
 ## Skills
 
@@ -40,7 +40,7 @@ belong together.
 | Project | Description |
 | --- | --- |
 | [solana-escrow-anchor](https://github.com/w2yiannn-arch/solana-escrow-anchor) | An Anchor escrow program example showing an escrow PDA vault, signer and relationship constraints, and atomic settlement. |
-| [solana-security-patterns](https://github.com/w2yiannn-arch/solana-security-patterns) | Seven Solana vulnerability patterns in Rust — vulnerable vs. secure implementations with tests, each mapped to the Anchor constraint that prevents it. |
+| [solana-security-patterns](https://github.com/w2yiannn-arch/solana-security-patterns) | Seven Solana vulnerability patterns in Rust — vulnerable vs. secure implementations with tests, each mapped to the Anchor fix that prevents it. |
 | [solana-security-notes](https://github.com/w2yiannn-arch/solana-security-notes) | Audit methodology, an Anchor audit checklist, and a catalog of common Solana vulnerability classes. |
 | [solana-tx-inspector](https://github.com/w2yiannn-arch/solana-tx-inspector) | A small TypeScript tool for inspecting Solana transactions and accounts. |
 
